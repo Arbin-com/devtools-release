@@ -1,0 +1,47 @@
+{
+  "tool": "unit-sim",
+  "version": "0.2.0",
+  "published": "2026-12-14T07:36:59Z",
+  "platforms": {
+    "win-x64": {
+      "github_owner": "Arbin-com",
+      "github_repo": "Others-develop",
+      "github_tag": "unit-sim@0.2.0",
+      "github_asset": "unit-sim-0.2.0-win-x64.zip",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/Others-develop/releases/assets/878433893",
+      "sha256": "8d72e3ef737fdeecb6f39880233c8d602ecbc332a887c6d5931d4546c7ea7ef6"
+    },
+    "linux-x64": {
+      "github_owner": "Arbin-com",
+      "github_repo": "Others-develop",
+      "github_tag": "unit-sim@0.2.0",
+      "github_asset": "unit-sim-0.2.0-linux-x64.tar.gz",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/Others-develop/releases/assets/878433988",
+      "sha256": "844ac2d39943e0c2bfc5a1d2d0c001099269e566a59e8d81cc1d59b4df8086c2"
+    },
+    "linux-arm64": {
+      "github_owner": "Arbin-com",
+      "github_repo": "Others-develop",
+      "github_tag": "unit-sim@0.2.0",
+      "github_asset": "unit-sim-0.2.0-linux-arm64.tar.gz",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/Others-develop/releases/assets/878434209",
+      "sha256": "ad149d07f8af133b061d1922d91e3c77b8b32394fec3e2ada51344f662ba2c93"
+    },
+    "osx-x64": {
+      "github_owner": "Arbin-com",
+      "github_repo": "Others-develop",
+      "github_tag": "unit-sim@0.2.0",
+      "github_asset": "unit-sim-0.2.0-osx-x64.tar.gz",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/Others-develop/releases/assets/878434796",
+      "sha256": "a54294777ed4a43220e4ac906495585eb28faf8edab42e92c37a547d3a90e810"
+    },
+    "osx-arm64": {
+      "github_owner": "Arbin-com",
+      "github_repo": "Others-develop",
+      "github_tag": "unit-sim@0.2.0",
+      "github_asset": "unit-sim-0.2.0-osx-arm64.tar.gz",
+      "github_asset_api_url": "https://api.github.com/repos/Arbin-com/Others-develop/releases/assets/878434899",
+      "sha256": "b944089983051b514d03d2ab738535331825343e0a83a124e7ca66ce221e1510"
+    }
+  }
+}
